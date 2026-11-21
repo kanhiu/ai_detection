@@ -1,0 +1,52 @@
+[
+    {
+        "id": "TC01",
+        "query": "Detect suspicious PowerShell execution using Base64 encoded command patterns.",
+        "logsource": {
+            "product": "windows",
+            "category": "process_creation"
+        },
+        "event_id": 1,
+        "ground_truth": "evaluation/ground_truth/TC01.yml"
+    },
+    {
+        "id": "TC02",
+        "query": "Detect PowerShell Invoke-WebRequest downloading content to suspicious locations such as Temp or AppData.",
+        "logsource": {
+            "product": "windows",
+            "category": "process_creation"
+        },
+        "event_id": 1,
+        "ground_truth": "evaluation/ground_truth/TC02.yml"
+    },
+    {
+        "id": "TC04",
+        "query": "Detect certutil.exe decoding Base64 or hexadecimal files using decode or decodehex flags.",
+        "logsource": {
+            "product": "windows",
+            "category": "process_creation"
+        },
+        "event_id": 1,
+        "ground_truth": "evaluation/ground_truth/TC04.yml"
+    },
+    {
+        "id": "TC06",
+        "query": "Detect regsvr32.exe using the /i flag with HTTP or FTP URLs.",
+        "logsource": {
+            "product": "windows",
+            "category": "process_creation"
+        },
+        "event_id": 1,
+        "ground_truth": "evaluation/ground_truth/TC06.yml"
+    },
+    {
+        "id": "TC09",
+        "query": "Detect whoami.exe execution with the /all parameter for detailed system and user information discovery.",
+        "logsource": {
+            "product": "windows",
+            "category": "process_creation"
+        },
+        "event_id": 1,
+        "ground_truth": "evaluation/ground_truth/TC09.yml"
+    }
+]
